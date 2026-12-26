@@ -146,29 +146,29 @@ footer{background:#503541}
 }
 
 
-/* Floating sprinkle and heart animation in the hero */
+/* Brighter, more visible floating sprinkles and hearts */
 .hero{isolation:isolate;overflow:hidden}
-.hero-sprinkles{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
-.hero-copy{position:relative;z-index:3}
+.hero-sprinkles{position:absolute;inset:0;z-index:4;pointer-events:none;overflow:hidden}
+.hero-copy{position:relative;z-index:5}
 .hero-photo{position:relative;z-index:1}
-.sprinkle{position:absolute;display:block;left:var(--x);top:var(--y);font-family:Georgia,serif;font-size:var(--size);line-height:1;color:var(--tone);opacity:0;animation:sprinkleFloat var(--duration) ease-in-out var(--delay) infinite}
-.s1{--x:5%;--y:18%;--size:23px;--tone:#f06b83;--duration:6.5s;--delay:-1s}
-.s2{--x:18%;--y:72%;--size:22px;--tone:#f2bd58;--duration:7s;--delay:-4s}
-.s3{--x:31%;--y:13%;--size:30px;--tone:#79bba6;--duration:5.8s;--delay:-2s}
-.s4{--x:43%;--y:82%;--size:27px;--tone:#ed8ca2;--duration:7.2s;--delay:-5s}
-.s5{--x:8%;--y:53%;--size:25px;--tone:#f2bd58;--duration:6.2s;--delay:-3s}
-.s6{--x:48%;--y:29%;--size:18px;--tone:#f06b83;--duration:7.4s;--delay:-6s}
-.s7{--x:25%;--y:91%;--size:25px;--tone:#79bba6;--duration:6.7s;--delay:-2.5s}
-.s8{--x:38%;--y:5%;--size:20px;--tone:#e6a34a;--duration:5.9s;--delay:-4.5s}
-.s9{--x:3%;--y:88%;--size:23px;--tone:#ed8ca2;--duration:7.1s;--delay:-1.5s}
-.s10{--x:46%;--y:61%;--size:32px;--tone:#f2bd58;--duration:6.4s;--delay:-5.5s}
-.s11{--x:15%;--y:35%;--size:17px;--tone:#79bba6;--duration:7.3s;--delay:-3.5s}
-.s12{--x:34%;--y:48%;--size:18px;--tone:#f06b83;--duration:6s;--delay:-.5s}
-.s13{--x:28%;--y:25%;--size:14px;--tone:#e6a34a;--duration:7.5s;--delay:-6.5s}
-.s14{--x:42%;--y:94%;--size:22px;--tone:#79bba6;--duration:6.8s;--delay:-2s}
-@keyframes sprinkleFloat{0%{transform:translate3d(0,18px,0) rotate(-18deg) scale(.7);opacity:0}18%{opacity:.8}55%{transform:translate3d(10px,-24px,0) rotate(16deg) scale(1);opacity:.75}85%{opacity:.45}100%{transform:translate3d(-5px,-48px,0) rotate(32deg) scale(.8);opacity:0}}
+.sprinkle{position:absolute;display:block;left:var(--x);top:var(--y);font-family:Georgia,serif;font-size:var(--size);line-height:1;color:var(--tone);opacity:0;text-shadow:0 2px 0 #fff,0 0 12px #fff,0 3px 14px #d94c78a8;filter:drop-shadow(0 2px 3px #a43b634d);animation:sprinkleFloat var(--duration) ease-in-out var(--delay) infinite}
+.s1{--x:5%;--y:18%;--size:36px;--tone:#e82f68;--duration:5.2s;--delay:-1s}
+.s2{--x:18%;--y:72%;--size:34px;--tone:#e99a00;--duration:5.5s;--delay:-4s}
+.s3{--x:31%;--y:13%;--size:40px;--tone:#168c69;--duration:4.8s;--delay:-2s}
+.s4{--x:43%;--y:82%;--size:39px;--tone:#e83d75;--duration:5.6s;--delay:-5s}
+.s5{--x:8%;--y:53%;--size:36px;--tone:#e99a00;--duration:5.1s;--delay:-3s}
+.s6{--x:48%;--y:29%;--size:30px;--tone:#e82f68;--duration:5.8s;--delay:-3s}
+.s7{--x:25%;--y:91%;--size:36px;--tone:#168c69;--duration:5.4s;--delay:-2.5s}
+.s8{--x:38%;--y:5%;--size:34px;--tone:#d98900;--duration:4.9s;--delay:-4.5s}
+.s9{--x:3%;--y:88%;--size:35px;--tone:#e83d75;--duration:5.7s;--delay:-1.5s}
+.s10{--x:46%;--y:61%;--size:42px;--tone:#e99a00;--duration:5.2s;--delay:-3.5s}
+.s11{--x:15%;--y:35%;--size:30px;--tone:#168c69;--duration:5.8s;--delay:-3.5s}
+.s12{--x:34%;--y:48%;--size:31px;--tone:#e82f68;--duration:4.9s;--delay:-.5s}
+.s13{--x:28%;--y:25%;--size:27px;--tone:#d98900;--duration:5.6s;--delay:-2.5s}
+.s14{--x:42%;--y:94%;--size:34px;--tone:#168c69;--duration:5.3s;--delay:-2s}
+@keyframes sprinkleFloat{0%{transform:translate3d(0,25px,0) rotate(-24deg) scale(.8);opacity:0}12%{opacity:1}48%{transform:translate3d(15px,-28px,0) rotate(22deg) scale(1.2);opacity:1}78%{opacity:.9}100%{transform:translate3d(-10px,-65px,0) rotate(48deg) scale(.9);opacity:0}}
 @media(max-width:780px){.hero-sprinkles{inset:0 0 430px}.sprinkle{font-size:calc(var(--size)*.8)}.s4,.s6,.s10,.s14{display:none}}
-@media(prefers-reduced-motion:reduce){.sprinkle{animation:none;opacity:.38;transform:none}}
+@media(prefers-reduced-motion:reduce){.sprinkle{animation:none;opacity:.65;transform:none}}
 
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Love By Cake","url":"https://www.lovebycakelondon.com/","telephone":"+447794745253","email":"lovebycake@hotmail.com","address":{"@type":"PostalAddress","addressLocality":"Richmond","addressRegion":"London","addressCountry":"GB"},"description":"Independent patisserie specialising in handcrafted petit fours, macarons, cupcakes and bespoke celebration cakes."}</script>
