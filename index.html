@@ -285,7 +285,9 @@ document.querySelectorAll('[data-menu-carousel]').forEach(track=>{
     }
     requestAnimationFrame(animate);
   }
-  measure();window.addEventListener('resize',measure,{passive:true});
+  measure();
+  track.querySelectorAll('img').forEach(img=>img.addEventListener('load',measure,{once:true}));
+  window.addEventListener('resize',measure,{passive:true});
   if(!reducedMotion)requestAnimationFrame(animate);
   viewport.addEventListener('pointerdown',e=>{
     pauseFor(2200);
@@ -296,7 +298,7 @@ document.querySelectorAll('[data-menu-carousel]').forEach(track=>{
   viewport.addEventListener('pointerup',stopDrag);viewport.addEventListener('pointercancel',stopDrag);viewport.addEventListener('lostpointercapture',stopDrag);
   viewport.addEventListener('touchstart',()=>pauseFor(2600),{passive:true});
   viewport.addEventListener('wheel',()=>pauseFor(2200),{passive:true});
-  viewport.addEventListener('scroll',()=>pauseFor(1600),{passive:true});
+  // Do not pause on the scroll event: automatic movement also changes scrollLeft.
   viewport.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key))pauseFor(2200);});
 });
 </script>
