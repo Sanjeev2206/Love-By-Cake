@@ -145,6 +145,31 @@ footer{background:#503541}
  @keyframes happyBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 }
 
+
+/* Floating sprinkle and heart animation in the hero */
+.hero{isolation:isolate;overflow:hidden}
+.hero-sprinkles{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.hero-copy{position:relative;z-index:3}
+.hero-photo{position:relative;z-index:1}
+.sprinkle{position:absolute;display:block;left:var(--x);top:var(--y);font-family:Georgia,serif;font-size:var(--size);line-height:1;color:var(--tone);opacity:0;animation:sprinkleFloat var(--duration) ease-in-out var(--delay) infinite}
+.s1{--x:5%;--y:18%;--size:23px;--tone:#f06b83;--duration:6.5s;--delay:-1s}
+.s2{--x:18%;--y:72%;--size:22px;--tone:#f2bd58;--duration:7s;--delay:-4s}
+.s3{--x:31%;--y:13%;--size:30px;--tone:#79bba6;--duration:5.8s;--delay:-2s}
+.s4{--x:43%;--y:82%;--size:27px;--tone:#ed8ca2;--duration:7.2s;--delay:-5s}
+.s5{--x:8%;--y:53%;--size:25px;--tone:#f2bd58;--duration:6.2s;--delay:-3s}
+.s6{--x:48%;--y:29%;--size:18px;--tone:#f06b83;--duration:7.4s;--delay:-6s}
+.s7{--x:25%;--y:91%;--size:25px;--tone:#79bba6;--duration:6.7s;--delay:-2.5s}
+.s8{--x:38%;--y:5%;--size:20px;--tone:#e6a34a;--duration:5.9s;--delay:-4.5s}
+.s9{--x:3%;--y:88%;--size:23px;--tone:#ed8ca2;--duration:7.1s;--delay:-1.5s}
+.s10{--x:46%;--y:61%;--size:32px;--tone:#f2bd58;--duration:6.4s;--delay:-5.5s}
+.s11{--x:15%;--y:35%;--size:17px;--tone:#79bba6;--duration:7.3s;--delay:-3.5s}
+.s12{--x:34%;--y:48%;--size:18px;--tone:#f06b83;--duration:6s;--delay:-.5s}
+.s13{--x:28%;--y:25%;--size:14px;--tone:#e6a34a;--duration:7.5s;--delay:-6.5s}
+.s14{--x:42%;--y:94%;--size:22px;--tone:#79bba6;--duration:6.8s;--delay:-2s}
+@keyframes sprinkleFloat{0%{transform:translate3d(0,18px,0) rotate(-18deg) scale(.7);opacity:0}18%{opacity:.8}55%{transform:translate3d(10px,-24px,0) rotate(16deg) scale(1);opacity:.75}85%{opacity:.45}100%{transform:translate3d(-5px,-48px,0) rotate(32deg) scale(.8);opacity:0}}
+@media(max-width:780px){.hero-sprinkles{inset:0 0 430px}.sprinkle{font-size:calc(var(--size)*.8)}.s4,.s6,.s10,.s14{display:none}}
+@media(prefers-reduced-motion:reduce){.sprinkle{animation:none;opacity:.38;transform:none}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Love By Cake","url":"https://www.lovebycakelondon.com/","telephone":"+447794745253","email":"lovebycake@hotmail.com","address":{"@type":"PostalAddress","addressLocality":"Richmond","addressRegion":"London","addressCountry":"GB"},"description":"Independent patisserie specialising in handcrafted petit fours, macarons, cupcakes and bespoke celebration cakes."}</script>
 </head>
@@ -152,7 +177,9 @@ footer{background:#503541}
 <div class="announcement">Handcrafted with care · Richmond, London · Bespoke orders welcome</div>
 <header><a class="brand" href="#home">LOVE BY CAKE<span>HANDMADE PATISSERIE</span></a><nav><a href="#story">About</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#faq">FAQ</a><a href="https://www.lovebycakelondon.com/online-ordering" target="_blank" rel="noopener">Order online ↗</a><a href="#contact" class="nav-cta">Contact</a></nav></header>
 <main id="home">
-<section class="hero"><div class="hero-copy"><div class="hero-kicker">A little independent patisserie in Richmond, London</div><div class="hero-brand">LOVE BY CAKE</div><h1>Made by hand.<br>Made especially for you.</h1><p class="hero-personal">Hello, I’m Yui. I’m a pastry chef and the hands behind Love By Cake. I make delicate petit fours, macarons and celebration cakes with care, bringing a little sweetness to your gatherings, gifts and special moments.</p><div class="hero-signoff">With love, Yui ♡</div><div class="hero-actions"><a class="btn" href="https://www.lovebycakelondon.com/online-ordering" target="_blank" rel="noopener">Order online ↗</a><a class="btn outline" href="#menu">Explore the menu</a></div></div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1500&q=90" alt="Elegant patisserie cupcakes and delicate sweet treats" fetchpriority="high"><div class="hero-note">A little sweetness goes a long way.</div></div></section>
+<section class="hero"><div class="hero-sprinkles" aria-hidden="true">
+<span class="sprinkle s1">♥</span><span class="sprinkle s2">✦</span><span class="sprinkle s3">•</span><span class="sprinkle s4">♡</span><span class="sprinkle s5">✧</span><span class="sprinkle s6">♥</span><span class="sprinkle s7">•</span><span class="sprinkle s8">✦</span><span class="sprinkle s9">♡</span><span class="sprinkle s10">•</span><span class="sprinkle s11">✧</span><span class="sprinkle s12">♥</span><span class="sprinkle s13">•</span><span class="sprinkle s14">✦</span>
+</div><div class="hero-copy"><div class="hero-kicker">A little independent patisserie in Richmond, London</div><div class="hero-brand">LOVE BY CAKE</div><h1>Made by hand.<br>Made especially for you.</h1><p class="hero-personal">Hello, I’m Yui. I’m a pastry chef and the hands behind Love By Cake. I make delicate petit fours, macarons and celebration cakes with care, bringing a little sweetness to your gatherings, gifts and special moments.</p><div class="hero-signoff">With love, Yui ♡</div><div class="hero-actions"><a class="btn" href="https://www.lovebycakelondon.com/online-ordering" target="_blank" rel="noopener">Order online ↗</a><a class="btn outline" href="#menu">Explore the menu</a></div></div><div class="hero-photo"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1500&q=90" alt="Elegant patisserie cupcakes and delicate sweet treats" fetchpriority="high"><div class="hero-note">A little sweetness goes a long way.</div></div></section>
 <div class="strip"><span>Handcrafted petit fours</span><span>Macarons & meringues</span><span>Bespoke celebration cakes</span><span>Made in Richmond</span></div>
 <section class="section categories" id="collections"><div class="section-head"><div class="eyebrow">A little something for every occasion</div><h2>Made for sharing. Lovely to give.</h2><p>From delicate individual pastries to celebration cakes made just for you, explore a selection of our handmade favourites.</p></div><div class="category-grid">
 <article class="category"><img loading="lazy" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate celebration cake"><div class="cat-label"><small>Rich and indulgent</small><h3>Signature Cakes</h3></div></article>
