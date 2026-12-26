@@ -170,6 +170,13 @@ footer{background:#503541}
 @media(max-width:780px){.hero-sprinkles{inset:0 0 430px}.sprinkle{font-size:calc(var(--size)*.8)}.s4,.s6,.s10,.s14{display:none}}
 @media(prefers-reduced-motion:reduce){.sprinkle{animation:none;opacity:.65;transform:none}}
 
+
+.back-to-top{position:fixed;right:24px;bottom:24px;z-index:50;width:50px;height:50px;border:0;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#f06b83;color:#fff;font-size:25px;font-weight:700;line-height:1;box-shadow:0 8px 22px #9f3f5c55;cursor:pointer;transition:transform .2s,background .2s,opacity .2s}
+.back-to-top:hover{background:#dc526f;transform:translateY(-4px)}
+.back-to-top:focus-visible{outline:3px solid #503443;outline-offset:3px}
+@media(max-width:780px){.back-to-top{right:15px;bottom:16px;width:46px;height:46px}}
+@media(prefers-reduced-motion:reduce){.back-to-top{transition:none}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Love By Cake","url":"https://www.lovebycakelondon.com/","telephone":"+447794745253","email":"lovebycake@hotmail.com","address":{"@type":"PostalAddress","addressLocality":"Richmond","addressRegion":"London","addressCountry":"GB"},"description":"Independent patisserie specialising in handcrafted petit fours, macarons, cupcakes and bespoke celebration cakes."}</script>
 </head>
@@ -262,4 +269,5 @@ document.querySelectorAll('[data-menu-carousel]').forEach(track=>{
   });
 });
 </script>
+<button class="back-to-top" type="button" aria-label="Back to top" title="Back to top" onclick="window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})">↑</button>
 </body></html>
